@@ -1,18 +1,92 @@
 {
   "name": "kinetiqai",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "AI-Powered Movement & Posture Coach - Hackathon Project",
+  "main": "node_modules/expo/AppEntry.js",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "eject": "expo eject"
   },
+  "keywords": [
+    "ai",
+    "posture",
+    "movement",
+    "react-native",
+    "expo",
+    "tensorflow",
+    "pose-detection",
+    "mobile",
+    "health",
+    "wellness"
+  ],
+  "author": "Your Team Name",
+  "license": "MIT",
   "dependencies": {
-    "expo": "~54.0.31",
-    "expo-status-bar": "~3.0.9",
-    "react": "19.1.0",
-    "react-native": "0.81.5"
+    "@react-native-async-storage/async-storage": "1.18.2",
+    "@react-navigation/native": "^6.1.8",
+    "@react-navigation/native-stack": "^6.9.14",
+    "@tensorflow-models/pose-detection": "^2.1.0",
+    "@tensorflow/tfjs": "^4.11.0",
+    "expo": "~49.0.0",
+    "expo-camera": "~13.4.4",
+    "expo-gl": "~13.0.1",
+    "expo-gl-cpp": "~11.4.0",
+    "expo-status-bar": "~1.6.0",
+    "react": "18.2.0",
+    "react-native": "0.72.10",
+    "react-native-safe-area-context": "4.6.3",
+    "react-native-screens": "~3.22.0",
+    "react-native-svg": "13.9.0"
   },
-  "private": true
+  "devDependencies": {
+    "@babel/core": "^7.20.0"
+  },
+  "private": true,
+  "expo": {
+    "name": "KinetiqAI",
+    "slug": "kinetiqai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0E27"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourteam.kinetiqai",
+      "infoPlist": {
+        "NSCameraUsageDescription": "KinetiqAI needs camera access to analyze your posture and movement in real-time."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0E27"
+      },
+      "package": "com.yourteam.kinetiqai",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow KinetiqAI to access your camera for real-time posture analysis."
+        }
+      ]
+    ]
+  }
 }
